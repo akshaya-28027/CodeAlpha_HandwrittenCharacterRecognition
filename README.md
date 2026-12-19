@@ -18,5 +18,27 @@ MNIST or EMNIST handwritten character dataset.
 - NumPy
 - Matplotlib
 
-## Project Status
+## Project Results
+
+### Digit Recognition (MNIST)
+- Training Accuracy: 99.44%
+- Validation Accuracy: 98.68%
+
+### Alphabet Recognition (EMNIST)
+- Training Accuracy: 93.76%
+- Validation Accuracy: 92.55%
+- Test Accuracy: 91.19%
+
+### Technologies Used
+- Python
+- TensorFlow and Keras
+- CNN
+- NumPy
+- Matplotlib
+- Google Colab
+
+### Additional Feature
+- 3D visualization of handwritten digits and alphabets.
+
+### Project Status
 In Progress
