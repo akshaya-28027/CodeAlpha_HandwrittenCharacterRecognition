@@ -51,6 +51,8 @@ MNIST or EMNIST handwritten character dataset.
 ### Overall Status
 Both models were successfully loaded, tested, and evaluated using test datasets.
 - 
+## Project Status
+Project development and model testing completed. Final internship submission pending.
 
 ### Additional Feature
 - 3D visualization of handwritten digits and alphabets.
