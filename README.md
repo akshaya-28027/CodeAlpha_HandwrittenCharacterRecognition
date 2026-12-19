@@ -36,6 +36,21 @@ MNIST or EMNIST handwritten character dataset.
 - NumPy
 - Matplotlib
 - Google Colab
+- ## Final Testing Results
+
+### Digit Model Testing
+- Test Accuracy: 98.68%
+- Model Loading: Successful
+- Prediction Testing: Successful
+
+### Alphabet Model Testing
+- Test Accuracy: 91.19%
+- Model Loading: Successful
+- Prediction Testing: Successful
+
+### Overall Status
+Both models were successfully loaded, tested, and evaluated using test datasets.
+- 
 
 ### Additional Feature
 - 3D visualization of handwritten digits and alphabets.
