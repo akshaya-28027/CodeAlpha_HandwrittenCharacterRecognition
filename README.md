@@ -1,0 +1,2 @@
+# CodeAlpha_HandwrittenCharacterRecognition
+Machine Learning Internship Project-Handwritten Character Recognition
