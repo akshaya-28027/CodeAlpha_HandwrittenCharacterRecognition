@@ -56,6 +56,3 @@ Project development and model testing completed. Final internship submission pen
 
 ### Additional Feature
 - 3D visualization of handwritten digits and alphabets.
-
-### Project Status
-In Progress
